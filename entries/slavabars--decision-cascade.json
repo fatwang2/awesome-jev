@@ -1,0 +1,7 @@
+{
+  "name": "decision-cascade",
+  "repository": "slavabars/decision-cascade",
+  "description": "Self-hosted decision runtime implementing the /v1/systemone contract for typed Noul, Choice and Score decisions, with a cheap-to-strong cascade, temperature calibration and conformal certificates.",
+  "category": "research",
+  "evidence": ["api/server/systemone.py", "src/schemas.py"]
+}
