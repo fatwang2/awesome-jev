@@ -1,0 +1,7 @@
+{
+  "name": "JevOss",
+  "repository": "mertkayacs/jevoss",
+  "description": "Evaluation toolkit for any server that answers Jev's POST /v1/systemone: accuracy and calibration on 16 suites, five probes that change a request in ways that should leave the answer alone, temperature and conformal calibration on your own labelled data, and paired bootstrap comparisons of two runs. Apache-2.0.",
+  "category": "research",
+  "evidence": ["src/jevoss/runner.py", "src/jevoss/probes.py", "src/jevoss/calibrate.py", "src/jevoss/compare.py"]
+}
