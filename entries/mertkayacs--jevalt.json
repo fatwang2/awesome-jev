@@ -1,0 +1,7 @@
+{
+  "name": "JevAlt",
+  "repository": "mertkayacs/jevalt",
+  "description": "Three open-weights 4B decision models for English, Turkish and German (Deem-4B, Karar-4B, Wähler-4B) behind a server that accepts Jev's POST /v1/systemone requests and returns a probability for every option; the Q4_K_M build runs on a CPU in about 3 GB of RAM. Apache-2.0.",
+  "category": "research",
+  "evidence": ["src/jevalt/server.py", "src/jevalt/engine.py", "src/jevalt/backends/llamacpp.py"]
+}
